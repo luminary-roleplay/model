@@ -139,6 +139,7 @@ function Record:setDataMany(values, context)
     local changed = false
 
     for key, value in pairs(values) do
+        local value = value
         local oldValue = self.data[key]
 
         if not SharedUtils.deepEqual(oldValue, value) then
@@ -206,6 +207,7 @@ function Record:setStateMany(values, context)
     local changed = false
 
     for key, value in pairs(values) do
+        local value = value
         local oldValue = self.state[key]
 
         if not SharedUtils.deepEqual(oldValue, value) then
